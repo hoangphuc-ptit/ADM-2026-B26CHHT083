@@ -1,0 +1,18 @@
+{
+  "rows": 17544,
+  "columns": 17,
+  "null_cells": 0,
+  "duplicate_instant": 0,
+  "duplicate_date_hour": 0,
+  "cnt_not_equal_casual_plus_registered": 0,
+  "hr_outside_0_23": 0,
+  "normalized_outside_0_1": 0,
+  "corr_with_cnt": {
+    "casual": 0.761,
+    "registered": 0.9465,
+    "temp": 0.2062,
+    "hum": -0.0567,
+    "windspeed": -0.0107,
+    "hr": 0.2414
+  }
+}

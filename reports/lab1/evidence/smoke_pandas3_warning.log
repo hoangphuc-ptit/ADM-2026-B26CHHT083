@@ -1,0 +1,36 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/mnt/d/src/ptit-master/ptit-khai-pha-du-lieu-b26/.venv/lib/python3.11/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/25 09:55:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+{
+  "spark_version": "4.3.0",
+  "python": "3.11.16",
+  "master": "local[2]",
+  "rows": 10000,
+  "partitions": 2,
+  "groups": [
+    [
+      0,
+      2000
+    ],
+    [
+      1,
+      2000
+    ],
+    [
+      2,
+      2000
+    ],
+    [
+      3,
+      2000
+    ],
+    [
+      4,
+      2000
+    ]
+  ]
+}

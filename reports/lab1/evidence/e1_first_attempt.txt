@@ -1,0 +1,2 @@
+Chép từ terminal, lần chạy E1 đầu tiên (đã dừng): collect() lặp lại trên cùng một DataFrame.
+vòng 1  local[1]: nho_10k=0.065s  lon_50M=0.053s

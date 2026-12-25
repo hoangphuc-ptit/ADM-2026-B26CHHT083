@@ -1,0 +1,46 @@
+b26chht083@wsl:ADM-2026$ java -version; echo "JAVA_HOME=$JAVA_HOME"
+.venv/bin/python --version; .venv/bin/python -c "import pyspark; print(pyspark.__version__)"
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+JAVA_HOME=/home/pi/env/jdk-17.0.21.1+2
+b26chht083@wsl:ADM-2026$ .venv/bin/python --version; .venv/bin/python -c "import pyspark; print(pyspark.__version__)"
+Python 3.11.16
+4.3.0
+b26chht083@wsl:ADM-2026$ grep PRETTY_NAME /etc/os-release; nproc; free -h
+PRETTY_NAME="Ubuntu 26.04 LTS"
+16
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       1.7Gi       6.8Gi       261Mi       3.7Gi        10Gi
+Swap:          8.0Gi          0B       8.0Gi
+b26chht083@wsl:ADM-2026$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

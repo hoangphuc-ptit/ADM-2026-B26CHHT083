@@ -1,0 +1,10 @@
+vòng 1  local[1]: nho_10k=0.305s  lon_50M=1.586s
+vòng 1  local[2]: nho_10k=0.172s  lon_50M=0.898s
+vòng 2  local[2]: nho_10k=0.180s  lon_50M=0.861s
+vòng 2  local[1]: nho_10k=0.236s  lon_50M=1.534s
+vòng 3  local[1]: nho_10k=0.271s  lon_50M=1.547s
+vòng 3  local[2]: nho_10k=0.188s  lon_50M=0.884s
+
+workload    local[1] (s)  local[2] (s)   speedup
+nho_10k            0.271         0.182      1.48
+lon_50M            1.558         0.884      1.76

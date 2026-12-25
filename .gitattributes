@@ -1,0 +1,2 @@
+# Giữ nguyên byte của dữ liệu để SHA-256 trong PROVENANCE.md không đổi khi clone trên Windows
+data/raw/*.csv -text

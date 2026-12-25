@@ -1,0 +1,22 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 10:01:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
++---+------+---------+------------------+
+| hr|so_gio|tong_luot|           tb_luot|
++---+------+---------+------------------+
+| 18|   519|   134413| 258.9845857418112|
+| 17|   519|   134106|258.39306358381504|
+|  7|   519|   133856|257.91136801541427|
+|  8|   519|   133294|256.82851637764935|
+| 13|   519|    85213| 164.1868978805395|
+|  9|   519|    84828| 163.4450867052023|
+| 20|   519|    84583|162.97302504816955|
+| 10|   519|    84425|162.66859344894027|
++---+------+---------+------------------+
+only showing top 8 rows
+Đối chiếu bằng Python thuần:
+  hr=18: 134413 / 519 = 258.9846
+  hr= 5: 36847 / 519 = 70.9961
+Khớp cả 24 giờ.
